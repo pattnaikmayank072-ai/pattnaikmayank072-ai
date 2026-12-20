@@ -5,7 +5,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+- 💡 <em>✏️ 🎓 B.Tech CSE (AI & ML) student passionate about building innovative projects, exploring Artificial Intelligence, Machine Learning, and developing real-world solutions through code.</em>
 
 
 ## 📊 GitHub Stats & Trophies
@@ -64,68 +64,4 @@
 </div>
 
 <p align="center"><sub>Mayank Pattnaik · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
-1 of 1 free README exports remaining this month.
 
-Made with this template
-@harbertraj
-@jeanvonabidenheim
-@rajvirsingh2004
-@mirkashi
-@erfanhti
-@guilsc
-@radithya1210
-@shamimhosen75
-More like this
-
-Cyber Architect
-by @AthenaRavenXD
-
-Mohamed Ali
-by @mohamed-11441
-
-Night Shift
-by @Avijit010325
-
-Light one
-by @aastha-yadav2
-
-Simple Techy
-by @urbanxtreme
-
-Data Science
-by @Jyotirmay-ai
-Developers who built with GitSkins, in their own words.
-★★★★★
-Honestly, this is amazing work. As a backend dev, I am not that good with design so this is awesome!
-
-@ndirituart
-on Backend
-★★★★★
-o projeto e lindo e incrivel e ajuda muito
-
-@DevThyron
-on Chess Replay
-★★★★★
-genial
-
-@Oseroddroid
-on creative dev
-A GitHub profile README generator that uses your real profile
-README Studio turns a GitHub username into a finished profile README. Choose from free and Pro GitHub profile README templates, see each one with your own repositories and stats, then publish it to your profile or copy the Markdown.
-
-How it works
-Type your GitHub username
-README Studio reads your public profile: name, bio, pinned and top repositories, languages, stars and your contribution calendar. No sign-in is needed to preview.
-Pick a template
-Every template fills in with your own data, so you compare real versions of your profile, from recruiter-ready layouts to animated ones like Contribution City or Signal Run.
-Publish or copy the Markdown
-Publish to your username/username repository in one click, or copy the README.md. Cards and stats are images that refresh from your GitHub data after you publish.
-Questions
-Is this GitHub profile README generator free?
-Do I have to write Markdown?
-Can a GitHub profile README be animated?
-Where does my profile README go?
-More: all GitHub profile README templates, animated GitHub README ideas, a 3D contribution graph for your README and how README generators compare.
-
-Feedback
-×
